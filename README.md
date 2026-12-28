@@ -2,7 +2,7 @@
 
 Spike-Repo für die neue Sidebar-Optik, die im Haupt-Repo `FixCore-Development` landet.
 
-## Was Marco wollte (Sprachnachricht 27.12.2026, 20:32)
+## Entwurf (27.12.2026, 20:32)
 
 - Die alte Sidebar ist **funktional, aber nicht hübsch**.
 - Es soll **zum Rest der Software passen** (gleicher Card-Stil, gleiche Farben, gleiche Ruhe).
@@ -56,7 +56,7 @@ Nicht als NuGet-Paket oder Referenz, sondern **Styles und XAML werden in `MainWi
 ## Status
 
 - [x] Tag 1 (28.12.2026): Grundgerüst Spike + Haupt-Repo-Integration
-- [ ] Review durch Marco
+- [ ] Review 
 - [ ] Feinschliff nach Feedback
 
 ## Lizenz
