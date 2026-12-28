@@ -1,4 +1,4 @@
-# FixCore Spike: Sidebar-Redesign
+# FixCore: Sidebar-Redesign
 
 Spike-Repo für die neue Sidebar-Optik, die im Haupt-Repo `FixCore-Development` landet.
 
