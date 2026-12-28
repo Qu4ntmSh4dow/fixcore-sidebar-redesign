@@ -1,0 +1,19 @@
+<Window x:Class="FixCore.Sidebar.Demo.DemoWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sb="clr-namespace:FixCore.Sidebar"
+        Title="FixCore Sidebar — Spike"
+        Height="720"
+        Width="1100"
+        Background="{DynamicResource PanelBrush}">
+    <DockPanel>
+        <sb:Sidebar x:Name="SidebarControl" DockPanel.Dock="Left"/>
+        <Border Background="White" Margin="16">
+            <TextBlock x:Name="SelectedInfo"
+                       Text="Klicke links einen Eintrag an."
+                       FontSize="18"
+                       Margin="24"
+                       Foreground="#172B3A"/>
+        </Border>
+    </DockPanel>
+</Window>
